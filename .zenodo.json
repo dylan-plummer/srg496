@@ -1,0 +1,11 @@
+{
+  "title": "Strongly regular graphs with parameters (496,231,102,112)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Note, graphs and code: more than 3.43 x 10^110 pairwise non-isomorphic strongly regular graphs with parameters (496,231,102,112), an open row of Brouwer's table, from Steiner designs S(2,5,61) tiled by triangular graphs T(6) and Hadamard matrices.",
+  "creators": [
+    {"name": "Plummer, Dylan", "affiliation": "Case Western Reserve University School of Medicine, Cleveland, Ohio, USA", "orcid": "0000-0002-8901-5369"}
+  ],
+  "keywords": ["strongly regular graph", "equiangular tight frame", "Steiner system", "Hadamard matrix", "graph6"],
+  "license": "cc-by-4.0"
+}
